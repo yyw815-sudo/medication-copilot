@@ -1,0 +1,12 @@
+target/
+node_modules/
+dist/
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+*.log
+backend/out/
+.DS_Store
+Thumbs.db
